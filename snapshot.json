@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T21:09:40.019399+00:00",
-  "snapshot_id": 1376,
-  "snapshot_fetched_at": "2026-12-29T21:09:39.875774+00:00",
+  "generated_at": "2026-12-30T02:39:14.373661+00:00",
+  "snapshot_id": 1377,
+  "snapshot_fetched_at": "2026-12-30T02:39:14.198931+00:00",
   "asset_name": "AVE Santa Clara",
   "unit_count": 0,
   "units": [],
   "changes": {
     "compare": {
       "from_snapshot_id": 1,
-      "to_snapshot_id": 1376
+      "to_snapshot_id": 1377
     },
     "has_changes": true,
     "baseline": false,
@@ -2001,6 +2001,6 @@
         "snapshot_fetched_at": "2026-05-04T20:02:34.059395+00:00"
       }
     ],
-    "snapshot_count": 1376
+    "snapshot_count": 1377
   }
 }
